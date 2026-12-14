@@ -1,0 +1,6 @@
+__pycache__/
+*.pcap
+*.log
+*.jsonl
+trace_*.txt
+exercicio-12/relatorios/
